@@ -1,0 +1,737 @@
+{
+  "caduca": "2028-01-01T22:16:07+00:00",
+  "canal": "estable",
+  "clave_id": "alpek-2026-a",
+  "esquema": 2,
+  "fecha": "2026-11-27",
+  "indice": {
+    "archivo": "indice-7c8c7694.json.gz",
+    "sha256": "4ca41725280359f9ce4f1ce11e84ed2f0db6398bf8d2cff56da0d3e5893f6d19",
+    "tamano_bytes": 467459,
+    "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v5.13.9/indice-7c8c7694.json.gz"
+  },
+  "instalador": {
+    "archivo": "ALPEK_Setup_5.13.9.exe",
+    "sha256": "e631066c67d94dad6c8206779741cf6f11eba277843c53221807eb9a5ab4e000",
+    "tamano_bytes": 802547654,
+    "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v5.13.9/ALPEK_Setup_5.13.9.exe"
+  },
+  "novedades": {
+    "1.0.1": {
+      "en": [
+        "Fixes the comparison between part number and measures: two materials with different measures are no longer grouped.",
+        "Pairs that the engine rules out as «not the same» are no longer joined through a third material either.",
+        "The «to review» threshold of the Strict sensitivity goes from 85 % to 90 %."
+      ],
+      "es": [
+        "Corrige la comparación entre número de parte y medidas: dos materiales con medidas distintas ya no se agrupan.",
+        "Los pares que el motor descarta como «no son lo mismo» tampoco se juntan por medio de un tercer material.",
+        "El umbral «por revisar» de la sensibilidad Estricta pasa de 85 % a 90 %."
+      ],
+      "fr": [
+        "Corrige la comparaison entre numéro de pièce et dimensions : deux articles aux dimensions différentes ne sont plus regroupés.",
+        "Les paires que le moteur écarte comme « pas la même chose » ne sont pas non plus réunies par l’intermédiaire d’un troisième article.",
+        "Le seuil « à vérifier » de la sensibilité Strict passe de 85 % à 90 %."
+      ],
+      "pt": [
+        "Corrige a comparação entre número de peça e medidas: dois materiais com medidas diferentes não são mais agrupados.",
+        "Os pares que o motor descarta como «não são o mesmo» também não se juntam por meio de um terceiro material.",
+        "O limite «para revisar» da sensibilidade Estrita passa de 85 % para 90 %."
+      ]
+    },
+    "1.1.1": {
+      "en": [
+        "The configuration (dictionaries and settings) travels with each version: when updating, the program synchronizes it and keeps a copy of the previous one.",
+        "Your data and work files are not touched when updating."
+      ],
+      "es": [
+        "La configuración (diccionarios y ajustes) viaja con cada versión: al actualizar, el programa la sincroniza y guarda una copia de la anterior.",
+        "Tus datos y archivos de trabajo no se tocan al actualizar."
+      ],
+      "fr": [
+        "La configuration (dictionnaires et réglages) accompagne chaque version : à la mise à jour, le programme la synchronise et conserve une copie de la précédente.",
+        "Vos données et fichiers de travail ne sont pas touchés lors de la mise à jour."
+      ],
+      "pt": [
+        "A configuração (dicionários e ajustes) viaja com cada versão: ao atualizar, o programa a sincroniza e guarda uma cópia da anterior.",
+        "Seus dados e arquivos de trabalho não são alterados ao atualizar."
+      ]
+    },
+    "1.1.2": {
+      "en": [
+        "Internal security improvement: the audit key is no longer written in the source code. The Excel file is generated exactly as before."
+      ],
+      "es": [
+        "Mejora interna de seguridad: la clave de auditoría ya no está escrita en el código fuente. El Excel se genera igual que antes."
+      ],
+      "fr": [
+        "Amélioration interne de la sécurité : la clé d’audit n’est plus écrite dans le code source. Le fichier Excel est généré comme avant."
+      ],
+      "pt": [
+        "Melhoria interna de segurança: a chave de auditoria não está mais escrita no código-fonte. O Excel é gerado exatamente como antes."
+      ]
+    },
+    "1.2.2": {
+      "en": [
+        "New Settings screen (button in the top bar): language, «Clear memory» and program information.",
+        "«Clear memory» frees temporary memory without touching your loaded files, exported Excel files or the previous session."
+      ],
+      "es": [
+        "Nueva pantalla de Ajustes (botón en la barra superior): idioma, «Limpiar memoria» y datos del programa.",
+        "«Limpiar memoria» libera la memoria temporal sin tocar tus archivos cargados, los Excel exportados ni la sesión anterior."
+      ],
+      "fr": [
+        "Nouvel écran Paramètres (bouton dans la barre du haut) : langue, « Vider la mémoire » et renseignements sur le programme.",
+        "« Vider la mémoire » libère la mémoire temporaire sans toucher à vos fichiers chargés, aux fichiers Excel exportés ni à la session précédente."
+      ],
+      "pt": [
+        "Nova tela de Configurações (botão na barra superior): idioma, «Limpar memória» e dados do programa.",
+        "«Limpar memória» libera a memória temporária sem alterar seus arquivos carregados, os Excel exportados nem a sessão anterior."
+      ]
+    },
+    "1.3.2": {
+      "en": [
+        "New «What's new» tab in Settings: what each version brings, in your language."
+      ],
+      "es": [
+        "Nueva pestaña «Novedades» en Ajustes: lo que trae cada versión, en tu idioma."
+      ],
+      "fr": [
+        "Nouvel onglet « Nouveautés » dans Paramètres : ce qu’apporte chaque version, dans votre langue."
+      ],
+      "pt": [
+        "Nova aba «Novidades» em Configurações: o que cada versão traz, no seu idioma."
+      ]
+    },
+    "1.4.2": {
+      "en": [
+        "Light or dark theme in Settings > General. It is saved and applies the next time you open the program."
+      ],
+      "es": [
+        "Tema claro u oscuro en Ajustes > General. Se guarda y se aplica la próxima vez que abras el programa."
+      ],
+      "fr": [
+        "Thème clair ou foncé dans Paramètres > Général. Il est enregistré et s’applique à la prochaine ouverture du programme."
+      ],
+      "pt": [
+        "Tema claro ou escuro em Configurações > Geral. É salvo e vale na próxima vez que você abrir o programa."
+      ]
+    },
+    "1.5.2": {
+      "en": [
+        "Settings > What's new now has a «Change Log» banner showing the version the program was updated to."
+      ],
+      "es": [
+        "En Ajustes > Novedades hay un banner «Registro de cambios» con la versión a la que se actualizó el programa."
+      ],
+      "fr": [
+        "Dans Paramètres > Nouveautés, une bannière « Journal des modifications » indique la version à laquelle le programme a été mis à jour."
+      ],
+      "pt": [
+        "Em Configurações > Novidades há um banner «Registro de alterações» com a versão para a qual o programa foi atualizado."
+      ]
+    },
+    "2.5.2": {
+      "en": [
+        "New workstream home screen (Accounting, Maintenance, Manufacturing, Procurement, Quality, Sales and Supply Chain) with an always-visible side menu: pick the workstream and see its tools.",
+        "The «Home › Workstream › Tool» path is shown at the top, and «Switch tool» goes back to the list of your workstream.",
+        "Language (ES / EN / PT) and theme are changed only in Settings > General.",
+        "The side menu appears once you choose a workstream, and when you switch tools the program frees its temporary memory so it does not get overloaded."
+      ],
+      "es": [
+        "Nueva pantalla de inicio por workstream (Accounting, Maintenance, Manufacturing, Procurement, Quality, Sales y Supply Chain) con un menú lateral siempre visible: eliges el workstream y ves sus herramientas.",
+        "La ruta «Inicio › Workstream › Herramienta» se muestra arriba, y «Cambiar herramienta» vuelve a la lista de tu workstream.",
+        "El idioma (ES / EN / PT) y el tema se cambian solo en Ajustes > General.",
+        "El menú lateral aparece al elegir un workstream, y al cambiar de herramienta el programa libera su memoria temporal para no saturarse."
+      ],
+      "fr": [
+        "Nouvel écran d’accueil par secteur (Accounting, Maintenance, Manufacturing, Procurement, Quality, Sales et Supply Chain) avec un menu latéral toujours visible : vous choisissez le secteur et voyez ses outils.",
+        "Le chemin « Accueil › Secteur › Outil » s’affiche dans le haut, et « Changer d’outil » ramène à la liste de votre secteur.",
+        "La langue (ES / EN / PT) et le thème se changent uniquement dans Paramètres > Général.",
+        "Le menu latéral apparaît lorsque vous choisissez un secteur, et au changement d’outil, le programme libère sa mémoire temporaire pour ne pas se saturer."
+      ],
+      "pt": [
+        "Nova tela inicial por workstream (Accounting, Maintenance, Manufacturing, Procurement, Quality, Sales e Supply Chain) com um menu lateral sempre visível: você escolhe o workstream e vê as suas ferramentas.",
+        "O caminho «Início › Workstream › Ferramenta» aparece no topo, e «Trocar ferramenta» volta à lista do seu workstream.",
+        "O idioma (ES / EN / PT) e o tema são alterados apenas em Configurações > Geral.",
+        "O menu lateral aparece ao escolher um workstream e, ao trocar de ferramenta, o programa libera sua memória temporária para não sobrecarregar."
+      ]
+    },
+    "3.10.7": {
+      "en": [
+        "Customers and suppliers now has the same Criteria step as Materials: Filter 1 · Name and Filter 2 · Address with Strict / Normal / Flexible, an account-group filter, profiles and «Remember my decisions».",
+        "New warnings (⚠) that explain why a pair does not come out as a sure duplicate: branches (BRANCH 1 and 2), the same street with another number, different addresses, an almost identical tax ID and the same ID with another name.",
+        "No record with a useful pair is hidden any more: the «to review» ones join their group as «in doubt» and ECC versus S/4HANA lists every candidate.",
+        "Customers and suppliers also bring «Why are they considered similar?», a trend against the previous search, split the review (by account group or country) and the executive summary as a PDF.",
+        "New «Do not belong to the group» button in Materials and in Customers and suppliers: it takes several records out of the group at once, without closing it or moving on to the next one.",
+        "Materials understands typing errors better (for example «SEEL» for «STEEL»): with one error per description it finds 73 % of the duplicates instead of 56 %, with no loss of precision."
+      ],
+      "es": [
+        "Clientes y proveedores tiene ahora el mismo paso Criterios que Materiales: Filtro 1 · Nombre y Filtro 2 · Dirección con Estricto / Normal / Flexible, filtro por grupo de cuentas, perfiles y «Recordar mis decisiones».",
+        "Nuevos avisos (⚠) que explican por qué un par no sale como duplicado seguro: sucursales (SUC 1 y SUC 2), la misma calle con otro número, direcciones distintas, ID fiscal casi igual y el mismo ID con otro nombre.",
+        "Ningún registro con un par útil queda oculto: los «por revisar» entran a su grupo como «en duda» y ECC contra S/4HANA lista todos los candidatos.",
+        "Clientes y proveedores también trae «¿Por qué se consideran parecidos?», tendencia frente a la búsqueda anterior, repartir la revisión (por grupo de cuentas o país) y el resumen ejecutivo en PDF.",
+        "Nuevo botón «No pertenecen al grupo» en Materiales y en Clientes y proveedores: saca de una vez a varios registros del grupo, sin cerrarlo ni pasar al siguiente.",
+        "Materiales entiende mejor los errores de captura (por ejemplo «SEEL» por «STEEL»): con un error por descripción encuentra 73 % de los duplicados en lugar de 56 %, sin perder precisión."
+      ],
+      "fr": [
+        "L’outil Clients et fournisseurs a maintenant la même étape Critères que l’outil Articles : filtre 1 · Nom et filtre 2 · Adresse avec Strict / Normal / Souple, filtre par groupe de comptes, profils et « Mémoriser mes décisions ».",
+        "Nouveaux avertissements (⚠) qui expliquent pourquoi une paire ne sort pas comme doublon certain : succursales (SUC 1 et SUC 2), la même rue avec un autre numéro, des adresses différentes, un numéro fiscal presque identique et le même numéro avec un autre nom.",
+        "Aucun enregistrement ayant une paire utile n’est masqué : ceux « à vérifier » entrent dans leur groupe comme « incertains » et la comparaison entre ECC et S/4HANA énumère tous les candidats.",
+        "L’outil Clients et fournisseurs propose aussi « Pourquoi sont-ils jugés semblables? », la tendance par rapport à la recherche précédente, la répartition de la révision (par groupe de comptes ou pays) et le sommaire exécutif en PDF.",
+        "Nouveau bouton « N’appartiennent pas au groupe » dans les outils Articles et Clients et fournisseurs : il retire d’un coup plusieurs enregistrements du groupe, sans le fermer ni passer au suivant.",
+        "L’outil Articles comprend mieux les erreurs de saisie (par exemple « SEEL » pour « STEEL ») : avec une erreur par désignation, il trouve 73 % des doublons au lieu de 56 %, sans perdre de précision."
+      ],
+      "pt": [
+        "Clientes e fornecedores agora tem a mesma etapa Critérios que Materiais: Filtro 1 · Nome e Filtro 2 · Endereço com Estrito / Normal / Flexível, filtro por grupo de contas, perfis e «Lembrar minhas decisões».",
+        "Novos avisos (⚠) que explicam por que um par não sai como duplicado seguro: filiais (FILIAL 1 e 2), a mesma rua com outro número, endereços diferentes, ID fiscal quase igual e o mesmo ID com outro nome.",
+        "Nenhum registro com um par útil fica escondido: os «para revisar» entram no seu grupo como «em dúvida» e ECC frente ao S/4HANA lista todos os candidatos.",
+        "Clientes e fornecedores também traz «Por que são considerados parecidos?», tendência em relação à busca anterior, repartir a revisão (por grupo de contas ou país) e o resumo executivo em PDF.",
+        "Novo botão «Não pertencem ao grupo» em Materiais e em Clientes e fornecedores: tira vários registros do grupo de uma vez, sem fechá-lo nem passar ao próximo.",
+        "Materiais entende melhor os erros de digitação (por exemplo «SEEL» por «STEEL»): com um erro por descrição encontra 73 % dos duplicados em vez de 56 %, sem perder precisão."
+      ]
+    },
+    "3.5.2": {
+      "en": [
+        "A.L.P.E.K. now opens in its own window (no longer in a browser tab). If your computer cannot open it, it uses the browser as before.",
+        "When you close the window, the program closes and cleans up completely; there is no black console to close anymore."
+      ],
+      "es": [
+        "A.L.P.E.K. ahora se abre en su propia ventana (ya no en una pestaña del navegador). Si tu equipo no la puede abrir, usa el navegador como antes.",
+        "Al cerrar la ventana, el programa se cierra y limpia por completo; ya no hay una consola negra que cerrar."
+      ],
+      "fr": [
+        "A.L.P.E.K. s’ouvre maintenant dans sa propre fenêtre (et non plus dans un onglet du navigateur). Si votre ordinateur ne peut pas l’ouvrir, il utilise le navigateur comme avant.",
+        "À la fermeture de la fenêtre, le programme se ferme et nettoie complètement; il n’y a plus de console noire à fermer."
+      ],
+      "pt": [
+        "O A.L.P.E.K. agora abre em sua própria janela (e não mais em uma aba do navegador). Se o seu computador não conseguir abri-la, usa o navegador como antes.",
+        "Ao fechar a janela, o programa se encerra e limpa tudo; não há mais um console preto para fechar."
+      ]
+    },
+    "3.5.3": {
+      "en": [
+        "Opening the program in its own window no longer opens an extra browser tab as well."
+      ],
+      "es": [
+        "Al abrir el programa en su ventana propia ya no se abre además una pestaña del navegador."
+      ],
+      "fr": [
+        "À l’ouverture du programme dans sa propre fenêtre, un onglet du navigateur ne s’ouvre plus en même temps."
+      ],
+      "pt": [
+        "Ao abrir o programa na janela própria, não se abre mais uma aba extra do navegador."
+      ]
+    },
+    "3.6.3": {
+      "en": [
+        "In Settings > What's new, each version now shows whether it was a Fix, a Feature or a Major Update."
+      ],
+      "es": [
+        "En Ajustes > Novedades cada versión muestra si fue una Corrección, una Función nueva o una Actualización mayor."
+      ],
+      "fr": [
+        "Dans Paramètres > Nouveautés, chaque version indique s’il s’agit d’un correctif, d’une nouvelle fonction ou d’une mise à jour majeure."
+      ],
+      "pt": [
+        "Em Configurações > Novidades, cada versão mostra se foi uma Correção, uma Funcionalidade ou uma Atualização principal."
+      ]
+    },
+    "3.7.3": {
+      "en": [
+        "New: in Settings > Updates you can check for the new version, download it with a progress bar and install it when you confirm; only the files that changed are downloaded.",
+        "Every update is verified with a digital signature and checksums before installing; if anything fails, the previous version is kept.",
+        "A discreet notice tells you when a new version is available. You can turn off the automatic check in Settings."
+      ],
+      "es": [
+        "Nuevo: en Ajustes > Actualizaciones puedes buscar la versión nueva, descargarla con barra de progreso e instalarla cuando tú lo confirmes; baja solo los archivos que cambiaron.",
+        "Cada actualización se verifica con firma digital y huellas antes de instalarse; si algo falla, se conserva la versión anterior.",
+        "Un aviso discreto te dice cuando hay una versión nueva. Puedes desactivar la búsqueda automática en Ajustes."
+      ],
+      "fr": [
+        "Nouveau : dans Paramètres > Mises à jour, vous pouvez chercher la nouvelle version, la télécharger avec une barre de progression et l’installer lorsque vous le confirmez; seuls les fichiers modifiés sont téléchargés.",
+        "Chaque mise à jour est vérifiée par signature numérique et empreintes avant d’être installée; en cas d’échec, la version précédente est conservée.",
+        "Un avis discret vous signale qu’une nouvelle version est offerte. Vous pouvez désactiver la recherche automatique dans Paramètres."
+      ],
+      "pt": [
+        "Novo: em Configurações > Atualizações você pode buscar a versão nova, baixá-la com barra de progresso e instalá-la quando confirmar; só os arquivos que mudaram são baixados.",
+        "Cada atualização é verificada com assinatura digital e checksums antes de instalar; se algo falhar, a versão anterior é mantida.",
+        "Um aviso discreto informa quando há uma versão nova. Você pode desativar a busca automática em Configurações."
+      ]
+    },
+    "3.7.4": {
+      "en": [
+        "Tools now appear in the right workstreams: Materials in Procurement, Manufacturing, Maintenance and Quality; Customers and suppliers in Procurement and Sales. Accounting and Supply Chain show «Coming soon»."
+      ],
+      "es": [
+        "Las herramientas ahora aparecen en los workstreams que corresponden: Materiales en Compras, Manufactura, Mantenimiento y Calidad; Clientes y proveedores en Compras y Ventas. Contabilidad y Cadena de Suministro quedan como «Próximamente»."
+      ],
+      "fr": [
+        "Les outils apparaissent maintenant dans les secteurs correspondants : Articles dans Approvisionnement, Fabrication, Maintenance et Qualité; Clients et fournisseurs dans Approvisionnement et Ventes. Comptabilité et Chaîne d’approvisionnement demeurent « À venir »."
+      ],
+      "pt": [
+        "As ferramentas agora aparecem nos workstreams corretos: Materiais em Compras, Manufatura, Manutenção e Qualidade; Clientes e fornecedores em Compras e Vendas. Contabilidade e Cadeia de Suprimentos aparecem como «Em breve»."
+      ]
+    },
+    "3.7.5": {
+      "en": [
+        "Settings > Updates no longer shows the full repository address: only «GitHub · ALPEK-Releases», with a link.",
+        "When the side menu is hidden, the screen is now centered; before it stayed shifted to the right.",
+        "In step 2 of Materials, «How demanding do you want to be» is now two filters with fixed levels (Strict, Normal and Flexible), one for the description and one for the long text, together and without sliders. «Harmonize» also uses the three levels and only appears when comparing ECC against S/4HANA."
+      ],
+      "es": [
+        "En Ajustes > Actualizaciones ya no se muestra la dirección completa del repositorio: solo «GitHub · ALPEK-Releases», con un enlace.",
+        "Al ocultar el menú lateral, la pantalla se centra; antes quedaba corrida a la derecha.",
+        "En el paso 2 de Materiales, «Qué tan exigente quieres ser» ahora son dos filtros con niveles fijos (Estricto, Normal y Flexible), uno para la descripción y otro para el texto largo, juntos y sin barras. «Homologar» también usa los tres niveles y solo aparece al comparar ECC contra S/4HANA."
+      ],
+      "fr": [
+        "Dans Paramètres > Mises à jour, l’adresse complète du dépôt n’est plus affichée : seulement « GitHub · ALPEK-Releases », avec un lien.",
+        "Lorsque le menu latéral est masqué, l’écran est centré; auparavant, il restait décalé vers la droite.",
+        "À l’étape 2 des articles, « Quel degré d’exigence voulez-vous » comprend maintenant deux filtres à niveaux fixes (Strict, Normal et Souple), un pour la désignation et un pour le texte long, réunis et sans curseurs. « Harmoniser » utilise aussi les trois niveaux et n’apparaît que dans la comparaison entre ECC et S/4HANA."
+      ],
+      "pt": [
+        "Em Configurações > Atualizações não aparece mais o endereço completo do repositório: apenas «GitHub · ALPEK-Releases», com um link.",
+        "Ao ocultar o menu lateral, a tela fica centralizada; antes ficava deslocada para a direita.",
+        "Na etapa 2 de Materiais, «Qual o nível de exigência» agora são dois filtros com níveis fixos (Estrito, Normal e Flexível), um para a descrição e outro para o texto longo, juntos e sem barras. «Homologar» também usa os três níveis e só aparece ao comparar ECC contra S/4HANA."
+      ]
+    },
+    "3.8.5": {
+      "en": [
+        "New «FAQ» tab in Settings: short answers, with search and no internet needed, about the step 2 criteria, the Excel, updates and more.",
+        "If you can't find your question, contact the Master Data Supervisor."
+      ],
+      "es": [
+        "Nueva pestaña «Preguntas frecuentes» en Ajustes: respuestas cortas, con buscador y sin internet, sobre los criterios del paso 2, el Excel, las actualizaciones y más.",
+        "Si no encuentras tu duda, contacta al Supervisor de Datos Maestros."
+      ],
+      "fr": [
+        "Nouvel onglet « Foire aux questions » dans Paramètres : des réponses courtes, avec recherche et sans Internet, sur les critères de l’étape 2, le fichier Excel, les mises à jour et plus encore.",
+        "Si vous ne trouvez pas votre réponse, communiquez avec le superviseur des données de base."
+      ],
+      "pt": [
+        "Nova aba «Perguntas frequentes» em Configurações: respostas curtas, com busca e sem internet, sobre os critérios da etapa 2, o Excel, as atualizações e mais.",
+        "Se não encontrar sua dúvida, entre em contato com o Supervisor de Dados Mestres."
+      ]
+    },
+    "3.8.6": {
+      "en": [
+        "Settings > Updates: the «Download» button now appears right away when a new version is found; before it could stay hidden while the program verified the installed files.",
+        "The download size is worked out in the background and shown when ready."
+      ],
+      "es": [
+        "Ajustes > Actualizaciones: el botón «Descargar» aparece de inmediato al encontrar una versión nueva; antes podía no mostrarse mientras el programa verificaba los archivos instalados.",
+        "El tamaño de la descarga se calcula en segundo plano y se muestra cuando está listo."
+      ],
+      "fr": [
+        "Paramètres > Mises à jour : le bouton « Télécharger » apparaît dès qu’une nouvelle version est trouvée; auparavant, il pouvait ne pas s’afficher pendant que le programme vérifiait les fichiers installés.",
+        "La taille du téléchargement est calculée en arrière-plan et s’affiche lorsqu’elle est prête."
+      ],
+      "pt": [
+        "Configurações > Atualizações: o botão «Baixar» aparece imediatamente ao encontrar uma versão nova; antes podia não aparecer enquanto o programa verificava os arquivos instalados.",
+        "O tamanho do download é calculado em segundo plano e mostrado quando estiver pronto."
+      ]
+    },
+    "3.9.6": {
+      "en": [
+        "Materials remembers what you already discarded («Not duplicates» or separated from a group): it does not come back in later searches. You can turn it off or forget it in the Criteria step.",
+        "If your extract has the inventory value, the review starts with the most valuable groups and each group shows its value.",
+        "Each group and each pair has «Why are they considered similar?»: which words and measures they share and what only each one has.",
+        "Criteria profiles: save your step 2 choice with a name (for example «Maintenance · Flexible») and apply it in one click.",
+        "When exporting you see how you are doing compared with the previous search (groups, to review, materials analyzed).",
+        "New «Split the review»: a ZIP with one Excel per material type or group, to send each person their part.",
+        "New «Executive summary»: a one-page PDF with the key figures and the trend.",
+        "New «Export diagnostics» in Settings > About: a ZIP for the Master Data Supervisor or IT, with no SAP data.",
+        "Includes the fix for the «Download» button in Settings > Updates (3.8.6)."
+      ],
+      "es": [
+        "Materiales recuerda lo que ya descartaste («No son duplicados» o separado de un grupo): no vuelve a salir en las siguientes búsquedas. Se puede apagar u olvidar en el paso Criterios.",
+        "Si tu extracto trae el valor del inventario, la revisión empieza por los grupos que más valen y cada grupo muestra su valor.",
+        "Cada grupo y cada par trae «¿Por qué se consideran parecidos?»: qué palabras y medidas comparten y qué trae solo cada uno.",
+        "Perfiles de criterios: guarda tu elección del paso 2 con un nombre (por ejemplo «Mantenimiento · Flexible») y aplícala en un clic.",
+        "Al exportar ves cómo va frente a la búsqueda anterior (grupos, por revisar, materiales analizados).",
+        "Nuevo «Repartir la revisión»: un ZIP con un Excel por tipo o grupo de material, para mandar a cada quien lo suyo.",
+        "Nuevo «Resumen ejecutivo»: un PDF de una página con las cifras clave y la tendencia.",
+        "Nuevo «Exportar diagnóstico» en Ajustes > Acerca de: un ZIP para el Supervisor de Datos Maestros o TI, sin datos de SAP.",
+        "Incluye la corrección del botón «Descargar» de Ajustes > Actualizaciones (3.8.6)."
+      ],
+      "fr": [
+        "L’outil Articles se souvient de ce que vous avez déjà écarté (« Pas des doublons » ou séparé d’un groupe) : cela ne réapparaît pas dans les recherches suivantes. On peut désactiver cette mémoire ou l’effacer à l’étape Critères.",
+        "Si votre extraction contient la valeur du stock, la révision commence par les groupes qui valent le plus et chaque groupe affiche sa valeur.",
+        "Chaque groupe et chaque paire propose « Pourquoi sont-ils jugés semblables? » : les mots et les dimensions en commun et ce que chacun a en propre.",
+        "Profils de critères : enregistrez vos choix de l’étape 2 sous un nom (par exemple « Maintenance · Souple ») et appliquez-les en un clic.",
+        "À l’exportation, vous voyez l’évolution par rapport à la recherche précédente (groupes, éléments à vérifier, articles analysés).",
+        "Nouveau, « Répartir la révision » : un ZIP avec un fichier Excel par type ou groupe d’article, pour envoyer à chaque personne sa part.",
+        "Nouveau, « Sommaire exécutif » : un PDF d’une page avec les chiffres clés et la tendance.",
+        "Nouveau, « Exporter le diagnostic » dans Paramètres > À propos : un ZIP pour le superviseur des données de base ou les TI, sans données SAP.",
+        "Comprend le correctif du bouton « Télécharger » de Paramètres > Mises à jour (3.8.6)."
+      ],
+      "pt": [
+        "Materiais lembra o que você já descartou («Não são duplicados» ou separado de um grupo): não volta nas próximas buscas. Pode ser desligado ou esquecido na etapa Critérios.",
+        "Se o seu extrato trouxer o valor do estoque, a revisão começa pelos grupos que mais valem e cada grupo mostra seu valor.",
+        "Cada grupo e cada par traz «Por que são considerados parecidos?»: quais palavras e medidas compartilham e o que traz só cada um.",
+        "Perfis de critérios: salve sua escolha da etapa 2 com um nome (por exemplo «Manutenção · Flexível») e aplique com um clique.",
+        "Ao exportar você vê como está em relação à busca anterior (grupos, para revisar, materiais analisados).",
+        "Novo «Repartir a revisão»: um ZIP com um Excel por tipo ou grupo de material, para enviar a cada pessoa a sua parte.",
+        "Novo «Resumo executivo»: um PDF de uma página com os números-chave e a tendência.",
+        "Novo «Exportar diagnóstico» em Configurações > Sobre: um ZIP para o Supervisor de Dados Mestres ou a TI, sem dados do SAP.",
+        "Inclui a correção do botão «Baixar» em Configurações > Atualizações (3.8.6)."
+      ]
+    },
+    "3.9.7": {
+      "en": [
+        "No material with a «sure» or «to review» pair goes missing any more: in groups of more than 20 materials, the ones that got disconnected when the group was split are no longer lost.",
+        "A «to review» material whose pair was already in a sure group now shows up in that group, marked «in doubt» (it is not consolidated on its own).",
+        "ECC versus S/4HANA: besides the closest candidate, the others are listed («Other candidates in S/4HANA») and the Excel brings them as «Other candidate».",
+        "Criteria profiles: applying a profile no longer leaves a warning in the log."
+      ],
+      "es": [
+        "Ningún material con un par «seguro» o «por revisar» se queda sin aparecer: en grupos de más de 20 materiales ya no se pierden los que se desconectaban al partir el grupo.",
+        "Un material «por revisar» cuyo par ya estaba en un grupo seguro ahora aparece en ese grupo, marcado «en duda» (no se consolida solo).",
+        "ECC contra S/4HANA: además del candidato más parecido se listan los demás («Otros candidatos en S/4HANA») y el Excel los trae como «Otro candidato».",
+        "Perfiles de criterios: al aplicar un perfil ya no queda una advertencia en el registro."
+      ],
+      "fr": [
+        "Aucun article ayant une paire « certaine » ou « à vérifier » n’est laissé de côté : dans les groupes de plus de 20 articles, ceux qui se détachaient au découpage du groupe ne sont plus perdus.",
+        "Un article « à vérifier » dont la paire était déjà dans un groupe certain apparaît maintenant dans ce groupe, marqué « incertain » (il n’est pas regroupé automatiquement).",
+        "ECC et S/4HANA : en plus du candidat le plus semblable, les autres sont énumérés (« Autres candidats dans S/4HANA ») et le fichier Excel les présente comme « Autre candidat ».",
+        "Profils de critères : l’application d’un profil ne laisse plus d’avertissement dans le journal."
+      ],
+      "pt": [
+        "Nenhum material com um par «seguro» ou «para revisar» deixa de aparecer: em grupos com mais de 20 materiais não se perdem mais os que se desconectavam ao dividir o grupo.",
+        "Um material «para revisar» cujo par já estava em um grupo seguro agora aparece nesse grupo, marcado «em dúvida» (não é consolidado sozinho).",
+        "ECC contra S/4HANA: além do candidato mais parecido, os demais são listados («Outros candidatos no S/4HANA») e o Excel os traz como «Outro candidato».",
+        "Perfis de critérios: ao aplicar um perfil não fica mais um aviso no registro."
+      ]
+    },
+    "4.10.7": {
+      "en": [
+        "New in Maintenance: Equipment and Functional locations, two independent tools that read the SAP tables as they come out of SE16N (ECC and S/4HANA) and join them on their own: Equipment with EQUI, EQKT, EQUZ, ILOA and JEST; Functional locations with IFLOT, IFLOTX, ILOA and JEST.",
+        "A Criteria step like Materials: Strict / Normal / Flexible level, pair types to look for, options, filters (plant, type or category, start of the location), profiles and «Remember my decisions».",
+        "Clearer review: each group shows at a glance what is kept, what is the duplicate and what is left out; in groups of 3 or more you can mark several duplicates. «They are not duplicates» and «I am not sure» leave everything as «Keep» and move on to the next group.",
+        "Batch review with multiple selection, a colour table comparing every field, decision memory, a trend against the previous search, and splitting the review by plant, type or site.",
+        "ECC versus S/4HANA: compares object by object, with filters and a decision per pair or per batch; the «ECC vs S4» sheet is in the Excel.",
+        "Delivery: Excel for the business and an executive summary as a PDF."
+      ],
+      "es": [
+        "Nuevo en Mantenimiento: Equipos y Ubicaciones técnicas, dos herramientas independientes que leen las tablas de SAP tal como salen de SE16N (ECC y S/4HANA) y las unen solas: Equipos con EQUI, EQKT, EQUZ, ILOA y JEST; Ubicaciones con IFLOT, IFLOTX, ILOA y JEST.",
+        "Paso Criterios como en Materiales: nivel Estricto / Normal / Flexible, tipos de pares a buscar, opciones, filtros (centro, tipo o categoría, comienzo de la ubicación), perfiles y «Recordar mis decisiones».",
+        "Revisión más clara: cada grupo muestra a la vista qué se conserva, qué es el duplicado y qué queda fuera; en grupos de 3 o más se pueden marcar varios duplicados. «No son duplicados» y «No estoy seguro» dejan todo en «Conservar» y pasan al siguiente grupo.",
+        "Revisión por lote con selección múltiple, tabla de colores que compara cada dato, memoria de decisiones, tendencia frente a la búsqueda anterior y repartir la revisión por centro, tipo o planta.",
+        "ECC contra S/4HANA: compara objeto por objeto, con filtros y decisión por par o por lote; la hoja «ECC vs S4» va en el Excel.",
+        "Entrega: Excel para el negocio y resumen ejecutivo en PDF."
+      ],
+      "fr": [
+        "Nouveau dans Maintenance : Équipements et Postes techniques, deux outils indépendants qui lisent les tables SAP telles qu’elles sortent de SE16N (ECC et S/4HANA) et les réunissent eux-mêmes : Équipements avec EQUI, EQKT, EQUZ, ILOA et JEST; Postes techniques avec IFLOT, IFLOTX, ILOA et JEST.",
+        "Étape Critères comme pour les articles : niveau Strict / Normal / Souple, types de paires à chercher, options, filtres (division, type ou catégorie, début du poste technique), profils et « Mémoriser mes décisions ».",
+        "Révision plus claire : chaque groupe montre d’un coup d’œil ce qui est conservé, ce qui est le doublon et ce qui reste hors groupe; dans les groupes de 3 ou plus, on peut marquer plusieurs doublons. « Ce ne sont pas des doublons » et « Je ne suis pas certain » laissent tout à « Conserver » et passent au groupe suivant.",
+        "Révision par lot avec sélection multiple, tableau en couleurs qui compare chaque donnée, mémoire des décisions, tendance par rapport à la recherche précédente et répartition de la révision par division, type ou usine.",
+        "ECC et S/4HANA : comparaison objet par objet, avec filtres et décision par paire ou par lot; la feuille « ECC vs S4 » est incluse dans le fichier Excel.",
+        "Livrables : fichier Excel pour les responsables métier et sommaire exécutif en PDF."
+      ],
+      "pt": [
+        "Novo em Manutenção: Equipamentos e Locais de instalação, duas ferramentas independentes que leem as tabelas do SAP como saem da SE16N (ECC e S/4HANA) e as unem sozinhas: Equipamentos com EQUI, EQKT, EQUZ, ILOA e JEST; Locais com IFLOT, IFLOTX, ILOA e JEST.",
+        "Etapa Critérios como em Materiais: nível Estrito / Normal / Flexível, tipos de pares a buscar, opções, filtros (centro, tipo ou categoria, início do local), perfis e «Lembrar minhas decisões».",
+        "Revisão mais clara: cada grupo mostra à vista o que fica, o que é o duplicado e o que fica de fora; em grupos de 3 ou mais é possível marcar vários duplicados. «Não são duplicados» e «Não tenho certeza» deixam tudo como «Manter» e passam ao próximo grupo.",
+        "Revisão em lote com seleção múltipla, tabela de cores que compara cada dado, memória de decisões, tendência em relação à busca anterior e repartir a revisão por centro, tipo ou planta.",
+        "ECC frente ao S/4HANA: compara objeto por objeto, com filtros e decisão por par ou em lote; a aba «ECC vs S4» vai no Excel.",
+        "Entrega: Excel para o negócio e resumo executivo em PDF."
+      ]
+    },
+    "4.11.7": {
+      "en": [
+        "Frequently asked questions: new section «Equipment and Functional Locations (Maintenance)» with 7 questions: which SE16N tables to upload, what happens if one is missing, how a duplicate is decided, what Strict, Normal and Flexible do and their options, the ECC versus S/4HANA comparison, memory, review splitting and the summary, and how well tested they are with real data.",
+        "Available in Spanish, English and Portuguese, and searchable from Settings > Frequently asked questions."
+      ],
+      "es": [
+        "Preguntas frecuentes: nueva sección «Equipos y Ubicaciones técnicas (Mantenimiento)» con 7 preguntas: qué tablas de SE16N subir, qué pasa si falta una, cómo se decide un duplicado, qué hacen Estricto, Normal y Flexible y sus opciones, la comparación ECC contra S/4HANA, la memoria, el reparto y el resumen, y qué tan probadas están con datos reales.",
+        "Disponible en español, inglés y portugués, y se encuentra con el buscador de Ajustes > Preguntas frecuentes."
+      ],
+      "fr": [
+        "Foire aux questions : nouvelle section « Équipements et postes techniques (Maintenance) » avec 7 questions : les tables SE16N à charger, ce qui arrive s’il en manque une, comment on décide d’un doublon, ce que font Strict, Normal et Souple et leurs options, la comparaison entre ECC et S/4HANA, la mémoire, la répartition et le sommaire, et à quel point les outils ont été éprouvés avec des données réelles.",
+        "Offerte en espagnol, en anglais et en portugais, elle se consulte avec la recherche de Paramètres > Foire aux questions."
+      ],
+      "pt": [
+        "Perguntas frequentes: nova seção «Equipamentos e Locais de instalação (Manutenção)» com 7 perguntas: quais tabelas do SE16N carregar, o que acontece se faltar uma, como se decide um duplicado, o que fazem Estrito, Normal e Flexível e suas opções, a comparação ECC contra S/4HANA, a memória, a divisão da revisão e o resumo, e quão testadas estão com dados reais.",
+        "Disponível em espanhol, inglês e português, e pode ser encontrada com a busca de Configurações > Perguntas frequentes."
+      ]
+    },
+    "4.12.7": {
+      "en": [
+        "New «Load sheet» in Equipment Export: it downloads «MD_Source data of Equipment» with the tabs of the SAP migration template (Master Data, Partners, Short and Long Text), ready for the Fiori Migration Cockpit. There is no template to upload.",
+        "Only what is already clean goes in: unique records and those in groups you marked «They are not duplicates». Duplicates, «I am not sure» and anything not yet reviewed go out through the usual Excel.",
+        "It is available in the three Equipment searches: ECC, S/4HANA and ECC versus S/4HANA (in the last one, the ECC equipment that is not in S/4HANA yet goes in).",
+        "Before downloading you see how many records go in and which template columns will be empty, cut short or have dates that could not be read.",
+        "Equipment now reads more SAP data from the extract (authorization group, location, planner group, catalog profile, company code, business area…) to fill the sheet. How duplicates are searched does not change.",
+        "When you load a file, in any tool, you now see a bar with what the program is doing (reading, recognizing columns, cleaning, saving) and how many seconds it has taken; if you upload several SAP tables, which one it is on.",
+        "In \"Narrow what is compared\" (Equipment and Functional Locations) the filters now adjust to each other: if you pick a plant, the types or categories offer only those that exist in that plant, with their count; the total per plant is shown and the notice says \"X of Y will be compared\" for the chosen plants.",
+        "In \"Data quality\" (Equipment and Functional Locations) the detail of each issue is no longer blank: it shows the record with its description, type, manufacturer, model, serial number and location, and if the problem is a missing value it says \"<Empty>\", like any other empty cell.",
+        "The \"Switch tool\" button is now solid blue, like the main buttons, so it is easier to find.",
+        "On the file upload screens of Equipment, Functional Locations and Customers and Vendors, the title of each box now says what is uploaded and from which system, as in Materials (\"ECC equipment\", \"S/4HANA customers\"), without the table name.",
+        "Materials now accepts the SAP tables separately, as they come out of SE16N: MAKT (required), MARA and MBEW (recommended); MARC, MARD, MVKE, MARM and MLAN are recognised and not used. An already-joined extract still works.",
+        "Customers and vendors: each box accepts the extract or the SAP tables (KNA1 / LFA1 and DFKKBPTAXNUM for tax IDs; KNB1, KNVV, KNBK, KNVI, LFB1, LFM1, LFBK and LFBW are recognised and not used). The Excel workbook and the stand-alone TAX_ID moved to a collapsed \"Other ways to upload\" section, so the screen has less noise.",
+        "Supporting text is easier to read (firmer font) and the notice at the bottom of each step now sits next to the \"Next\" button."
+      ],
+      "es": [
+        "Nueva «Planilla de carga» en Exportar de Equipos: descarga «MD_Source data of Equipment» con las pestañas de la plantilla de migración de SAP (Master Data, Partners, Short and Long Text), lista para el Migration Cockpit de Fiori. No hay que subir ninguna plantilla.",
+        "Va solo lo que ya está limpio: los registros únicos y los de grupos que marcaste «No son duplicados». Los duplicados, los «No estoy seguro» y lo que sigue sin revisar salen por el Excel de siempre.",
+        "Está en las tres búsquedas de Equipos: ECC, S/4HANA y ECC contra S/4HANA (en esta última entran los equipos de ECC que todavía no están en S/4HANA).",
+        "Antes de descargar ves cuántos registros entran y cuáles columnas de la plantilla saldrán vacías, recortadas o con fechas que no se pudieron leer.",
+        "Equipos ahora lee del extracto más datos de SAP (grupo de autorización, emplazamiento, grupo planificador, perfil de catálogo, sociedad, área de empresa…) para llenar la planilla. No cambian cómo se buscan los duplicados.",
+        "Al cargar un archivo, en cualquier herramienta, ahora ves una barra con lo que va haciendo el programa (leer, reconocer columnas, limpiar, guardar) y los segundos que lleva; si subes varias tablas de SAP, cuál va.",
+        "En «Acotar lo que se compara» (Equipos y Ubicaciones técnicas) los filtros ahora se ajustan entre sí: si eliges un centro, los tipos o categorías ofrecen solo los que hay en ese centro, con su cantidad; se muestra el total por centro y el aviso dice «Se compararán X de Y» según los centros elegidos.",
+        "En «Calidad de los datos» (Equipos y Ubicaciones técnicas) el detalle de cada problema ya no sale en blanco: muestra el registro con su descripción, tipo, fabricante, modelo, serie y ubicación, y si el problema es que falta el dato lo dice «<Vacío>», igual que cualquier otra celda vacía.",
+        "El botón «Cambiar herramienta» ahora es azul sólido, como los botones principales, para encontrarlo más fácil.",
+        "En la carga de archivos de Equipos, Ubicaciones técnicas y Clientes y proveedores el título de cada cuadro dice, como en Materiales, qué se sube y de qué sistema («Equipos ECC», «Clientes S/4HANA»), sin el nombre de la tabla.",
+        "Materiales ahora acepta las tablas de SAP por separado, tal como salen de SE16N: MAKT (obligatoria), MARA y MBEW (recomendadas); MARC, MARD, MVKE, MARM y MLAN se reconocen y no se usan. También sigue aceptando un extracto ya junto.",
+        "Clientes y proveedores: cada cuadro acepta el extracto o las tablas de SAP (KNA1 / LFA1 y DFKKBPTAXNUM para los ID fiscales; KNB1, KNVV, KNBK, KNVI, LFB1, LFM1, LFBK y LFBW se reconocen y no se usan). El libro de Excel y el TAX_ID suelto quedaron en «Otras formas de cargar», plegado, para que la pantalla tenga menos ruido.",
+        "Los textos de apoyo se leen mejor (letra más firme) y el aviso del pie de cada paso queda junto al botón «Siguiente»."
+      ],
+      "fr": [
+        "Nouvelle « Feuille de chargement » dans Exporter pour les équipements : téléchargez « MD_Source data of Equipment » avec les onglets du modèle de migration SAP (Master Data, Partners, Short and Long Text), prêt pour le Migration Cockpit de Fiori. Aucun modèle à téléverser.",
+        "On inclut seulement ce qui est déjà nettoyé : les enregistrements uniques et ceux des groupes que vous avez marqués « Ce ne sont pas des doublons ». Les doublons, les « Je ne suis pas certain » et ce qui reste à examiner sortent par le fichier Excel habituel.",
+        "Elle est offerte pour les trois recherches d’équipements : ECC, S/4HANA et ECC et S/4HANA (dans cette dernière entrent les équipements d’ECC qui ne sont pas encore dans S/4HANA).",
+        "Avant le téléchargement, vous voyez combien d’enregistrements entrent et quelles colonnes du modèle seront vides, tronquées ou avec des dates illisibles.",
+        "L’outil Équipements lit maintenant plus de données SAP de l’extraction (groupe d’autorisation, localisation, groupe de planification, profil de catalogue, société, secteur d’exploitation…) pour remplir la feuille. Elles ne changent pas la façon de chercher les doublons.",
+        "Au chargement d’un fichier, dans tous les outils, une barre montre maintenant ce que fait le programme (lecture, reconnaissance des colonnes, nettoyage, enregistrement) et le nombre de secondes écoulées; si vous chargez plusieurs tables SAP, elle indique laquelle est en cours.",
+        "Dans « Limiter ce qui est comparé » (Équipements et Postes techniques), les filtres s’ajustent maintenant entre eux : si vous choisissez une division, les types ou catégories n’offrent que ceux de cette division, avec leur nombre; le total par division est affiché et l’avis indique combien d’éléments sur le total seront comparés selon les divisions choisies.",
+        "Dans « Qualité des données » (Équipements et Postes techniques), le détail de chaque problème n’est plus vide : il montre l’enregistrement avec sa désignation, son type, son fabricant, son modèle, son numéro de série et son emplacement, et lorsque le problème est une donnée manquante, il affiche « <Vide> », comme toute autre cellule vide.",
+        "Le bouton « Changer d’outil » est maintenant bleu plein, comme les boutons principaux, pour le trouver plus facilement.",
+        "Au chargement des fichiers des équipements, des postes techniques et des clients et fournisseurs, le titre de chaque zone indique, comme pour les articles, ce qu’on charge et de quel système (« Équipements ECC », « Clients S/4HANA »), sans le nom de la table.",
+        "L’outil Articles accepte maintenant les tables SAP séparément, telles qu’elles sortent de SE16N : MAKT (obligatoire), MARA et MBEW (recommandées); MARC, MARD, MVKE, MARM et MLAN sont reconnues et ne sont pas utilisées. Il accepte toujours une extraction déjà réunie.",
+        "Clients et fournisseurs : chaque zone accepte l’extraction ou les tables SAP (KNA1 / LFA1 et DFKKBPTAXNUM pour les numéros fiscaux; KNB1, KNVV, KNBK, KNVI, LFB1, LFM1, LFBK et LFBW sont reconnues et ne sont pas utilisées). Le classeur Excel et le TAX_ID séparé se trouvent dans « Autres façons de charger », replié, pour alléger l’écran.",
+        "Les textes d’appoint se lisent mieux (caractère plus marqué) et l’avis au bas de chaque étape se trouve à côté du bouton « Suivant »."
+      ],
+      "pt": [
+        "Nova «Planilha de carga» em Exportar de Equipamentos: baixa «MD_Source data of Equipment» com as abas do modelo de migração do SAP (Master Data, Partners, Short and Long Text), pronta para o Migration Cockpit do Fiori. Não é preciso enviar nenhum modelo.",
+        "Vai só o que já está limpo: os registros únicos e os de grupos que você marcou «Não são duplicados». Os duplicados, os «Não tenho certeza» e o que segue sem revisar saem pelo Excel de sempre.",
+        "Está nas três buscas de Equipamentos: ECC, S/4HANA e ECC contra S/4HANA (nesta última entram os equipamentos do ECC que ainda não estão no S/4HANA).",
+        "Antes de baixar você vê quantos registros entram e quais colunas do modelo sairão vazias, cortadas ou com datas que não puderam ser lidas.",
+        "Equipamentos agora lê do extrato mais dados do SAP (grupo de autorização, local, grupo de planejamento, perfil de catálogo, empresa, divisão…) para preencher a planilha. A forma de buscar duplicados não muda.",
+        "Ao carregar um arquivo, em qualquer ferramenta, agora você vê uma barra com o que o programa está fazendo (ler, reconhecer colunas, limpar, salvar) e os segundos que leva; se enviar várias tabelas do SAP, qual está em andamento.",
+        "Em \"Restringir o que é comparado\" (Equipamentos e Locais de instalação) os filtros agora se ajustam entre si: se escolher um centro, os tipos ou categorias oferecem só os que existem nesse centro, com sua quantidade; mostra-se o total por centro e o aviso diz \"Serão comparados X de Y\" conforme os centros escolhidos.",
+        "Em \"Qualidade dos dados\" (Equipamentos e Locais de instalação) o detalhe de cada problema não sai mais em branco: mostra o registro com descrição, tipo, fabricante, modelo, série e local, e se o problema é a falta do dado diz \"<Vazio>\", como qualquer outra célula vazia.",
+        "O botão \"Trocar ferramenta\" agora é azul sólido, como os botões principais, para encontrá-lo mais fácil.",
+        "Nas telas de envio de arquivos de Equipamentos, Locais de instalação e Clientes e fornecedores, o título de cada caixa agora diz o que se envia e de qual sistema, como em Materiais (\"Equipamentos ECC\", \"Clientes S/4HANA\"), sem o nome da tabela.",
+        "Materiais agora aceita as tabelas do SAP separadas, como saem da SE16N: MAKT (obrigatória), MARA e MBEW (recomendadas); MARC, MARD, MVKE, MARM e MLAN são reconhecidas e não são usadas. Um extrato já junto continua funcionando.",
+        "Clientes e fornecedores: cada caixa aceita o extrato ou as tabelas do SAP (KNA1 / LFA1 e DFKKBPTAXNUM para os IDs fiscais; KNB1, KNVV, KNBK, KNVI, LFB1, LFM1, LFBK e LFBW são reconhecidas e não são usadas). O livro do Excel e o TAX_ID avulso ficaram em \"Outras formas de enviar\", recolhido, para a tela ter menos ruído.",
+        "Os textos de apoio ficam mais fáceis de ler (letra mais firme) e o aviso do rodapé de cada etapa fica junto ao botão \"Próximo\"."
+      ]
+    },
+    "4.12.8": {
+      "en": [
+        "The home screen now shows a «Work in Progress» notice: A.L.P.E.K. is still under development and screens and features may change."
+      ],
+      "es": [
+        "La pantalla principal ahora muestra un aviso «Work in Progress»: A.L.P.E.K. sigue en desarrollo y pueden cambiar pantallas y funciones."
+      ],
+      "fr": [
+        "L’écran principal affiche maintenant un avis « Travaux en cours » : A.L.P.E.K. est encore en développement et des écrans et des fonctions peuvent changer."
+      ],
+      "pt": [
+        "A tela principal agora mostra um aviso «Work in Progress»: o A.L.P.E.K. ainda está em desenvolvimento e telas e funções podem mudar."
+      ]
+    },
+    "4.12.9": {
+      "en": [
+        "Fixed the «Work in Progress» notice on the home screen: the text «construction» no longer shows over the notice."
+      ],
+      "es": [
+        "Se corrige el aviso «Work in Progress» de la pantalla principal: ya no se ve el texto «construction» encima del aviso."
+      ],
+      "fr": [
+        "Correction de l’avis « Travaux en cours » de l’écran principal : le texte « construction » n’apparaît plus par-dessus l’avis."
+      ],
+      "pt": [
+        "Corrigido o aviso «Work in Progress» da tela principal: o texto «construction» não aparece mais sobre o aviso."
+      ]
+    },
+    "4.13.9": {
+      "en": [
+        "New language: French (Canada), alongside Spanish, English and Portuguese. Choose it in Settings > General; it applies to screens, messages, the FAQ, release notes, the Excel file and the PDF summary.",
+        "The installer can also be used in French.",
+        "Data matching does not change: descriptions are compared as before, and SAP file headers are still recognized in English, Spanish and Portuguese or by their technical name."
+      ],
+      "es": [
+        "Nuevo idioma: francés (de Canadá), junto a español, inglés y portugués. Se elige en Ajustes > General y vale para las pantallas, los avisos, las preguntas frecuentes, las novedades, el Excel y el resumen en PDF.",
+        "El instalador también se puede usar en francés.",
+        "La comparación de datos no cambia: las descripciones se comparan igual que antes y las cabeceras de los archivos de SAP se siguen reconociendo en inglés, español y portugués o por su nombre técnico."
+      ],
+      "fr": [
+        "Nouvelle langue : le français (Canada), en plus de l’espagnol, de l’anglais et du portugais. Choisissez-la dans Paramètres > Général; elle s’applique aux écrans, aux messages, à la foire aux questions, aux nouveautés, au fichier Excel et au sommaire PDF.",
+        "Le programme d’installation peut aussi être utilisé en français.",
+        "La comparaison des données ne change pas : les désignations sont comparées comme avant, et les en-têtes des fichiers SAP sont toujours reconnus en anglais, en espagnol et en portugais ou par leur nom technique."
+      ],
+      "pt": [
+        "Novo idioma: francês (do Canadá), junto com espanhol, inglês e português. Escolha em Configurações > Geral; vale para as telas, os avisos, as perguntas frequentes, as novidades, o Excel e o resumo em PDF.",
+        "O instalador também pode ser usado em francês.",
+        "A comparação de dados não muda: as descrições são comparadas como antes e os cabeçalhos dos arquivos do SAP continuam sendo reconhecidos em inglês, espanhol e português ou pelo nome técnico."
+      ]
+    },
+    "5.13.9": {
+      "en": [
+        "New tool in Maintenance: «Equipment BOMs». Upload the SAP tables together as they come out of SE16N (EQST, STAS and STPO; STKO, MAKT and EQUI recommended) and the program builds each bill of materials and looks for duplicates, in ECC or in S/4HANA.",
+        "Every group explains why: the colour table, a component-by-component comparison (what is equal, what changes, how much each component weighs according to how rare it is), the similarity bar with the minimum line and the signals for and against. You decide: they are duplicates, they are not, or you are not sure.",
+        "A sure duplicate is only the same equipment with two BOMs with an identical list. Twin equipment with the same list are not considered duplicates: you can ask to see them in step 2 and they are never sure.",
+        "It also flags quality issues: BOMs without components, repeated components, equipment with more than one BOM, BOMs without plant and equipment without description. Levels and weights have not been calibrated with business decisions yet, and for now BOMs do not compare ECC against S/4HANA.",
+        "Equipment BOMs looks and works like Equipment: the Strict, Normal and Flexible cards are the selector (click anywhere on them), filters adjust to each other, and «Data quality» shows each issue with its full BOM and says «<Empty>» where a value is missing.",
+        "When you upload several spreadsheets you now see the status of each one: waiting, being read (with the seconds) or read, besides the progress bar. It works in every tool."
+      ],
+      "es": [
+        "Nueva herramienta en Mantenimiento: «BOM de equipos». Sube juntas las tablas de SAP tal como salen de SE16N (EQST, STAS y STPO; recomendadas STKO, MAKT y EQUI) y el programa arma cada lista de materiales y busca las duplicadas, en ECC o en S/4HANA.",
+        "Cada grupo explica el porqué: la tabla de colores, una comparación componente por componente (qué es igual, qué cambia, cuánto pesa cada componente según lo raro que es), la barra de parecido con la raya del mínimo y las señales a favor y en contra. Tú decides: son duplicados, no lo son o no estás seguro.",
+        "Duplicado seguro es solo el mismo equipo con dos BOM de lista idéntica. Los equipos gemelos con la misma lista no se consideran duplicados: puedes pedir verlos en el paso 2 y nunca salen como seguros.",
+        "También señala problemas de calidad: BOM sin componentes, componentes repetidos, equipos con más de una BOM, BOM sin centro y equipos sin descripción. Los niveles y pesos todavía no se han calibrado con decisiones del negocio, y por ahora BOM no compara ECC contra S/4HANA.",
+        "BOM de equipos se ve y se usa como Equipos: las tarjetas de Estricto, Normal y Flexible son el selector (clic en cualquier parte), los filtros se ajustan entre sí y «Calidad de los datos» muestra cada problema con su BOM completa y dice «<Vacío>» donde falta un dato.",
+        "Al subir varias planillas ahora ves el estado de cada una: en espera, leyéndose (con los segundos) o leída, además de la barra de avance. Funciona en todas las herramientas."
+      ],
+      "fr": [
+        "Nouvel outil dans Maintenance : « Nomenclatures d’équipement ». Chargez ensemble les tables SAP telles qu’elles sortent de SE16N (EQST, STAS et STPO; STKO, MAKT et EQUI recommandées) et le programme construit chaque liste de composants et cherche les doublons, dans ECC ou dans S/4HANA.",
+        "Chaque groupe explique pourquoi : le tableau en couleurs, une comparaison composant par composant (ce qui est identique, ce qui change, le poids de chaque composant selon sa rareté), la barre de ressemblance avec le trait du minimum et les signaux favorables et contraires. C’est vous qui décidez : ce sont des doublons, ce n’en sont pas ou vous n’êtes pas certain.",
+        "Un doublon certain, c’est uniquement le même équipement avec deux nomenclatures à liste identique. Les équipements jumeaux avec la même liste ne sont pas considérés comme des doublons : vous pouvez demander à les voir à l’étape 2 et ils ne sortent jamais comme certains.",
+        "L’outil signale aussi les problèmes de qualité : nomenclatures sans composants, composants répétés, équipements avec plus d’une nomenclature, nomenclatures sans division et équipements sans désignation. Les niveaux et les poids n’ont pas encore été calibrés avec des décisions des responsables métier, et pour l’instant les nomenclatures ne se comparent pas entre ECC et S/4HANA.",
+        "Les nomenclatures d’équipement se présentent et s’utilisent comme les Équipements : les cartes Strict, Normal et Souple servent de sélecteur (cliquez n’importe où), les filtres s’ajustent entre eux et la « Qualité des données » montre chaque problème avec sa nomenclature complète et affiche « <Vide> » là où il manque une donnée.",
+        "Quand vous chargez plusieurs fichiers, vous voyez maintenant l’état de chacun : en attente, en cours de lecture (avec les secondes) ou lu, en plus de la barre de progression. Cela fonctionne dans tous les outils."
+      ],
+      "pt": [
+        "Nova ferramenta em Manutenção: «BOM de equipamentos». Envie juntas as tabelas do SAP como saem da SE16N (EQST, STAS e STPO; recomendadas STKO, MAKT e EQUI) e o programa monta cada lista de materiais e procura as duplicadas, no ECC ou no S/4HANA.",
+        "Cada grupo explica o porquê: a tabela de cores, uma comparação componente por componente (o que é igual, o que muda, quanto pesa cada componente conforme a raridade), a barra de semelhança com a linha do mínimo e os sinais a favor e contra. Você decide: são duplicados, não são, ou você não tem certeza.",
+        "Duplicado certo é só o mesmo equipamento com duas BOM de lista idêntica. Equipamentos gêmeos com a mesma lista não são considerados duplicados: você pode pedir para vê-los no passo 2 e nunca saem como certos.",
+        "Também aponta problemas de qualidade: BOM sem componentes, componentes repetidos, equipamentos com mais de uma BOM, BOM sem centro e equipamentos sem descrição. Os níveis e pesos ainda não foram calibrados com decisões do negócio e, por enquanto, BOM não compara ECC com S/4HANA.",
+        "BOM de equipamentos tem a mesma aparência e uso de Equipamentos: os cartões Estrito, Normal e Flexível são o seletor (clique em qualquer parte), os filtros se ajustam entre si e «Qualidade dos dados» mostra cada problema com a BOM completa e diz «<Vazio>» onde falta um dado.",
+        "Ao enviar várias planilhas você agora vê o estado de cada uma: em espera, sendo lida (com os segundos) ou lida, além da barra de avanço. Funciona em todas as ferramentas."
+      ]
+    }
+  },
+  "paquetes": [
+    {
+      "archivo": "app-ee9af6d3.zip",
+      "id": "app-ee9af6d3",
+      "sha256": "ee9af6d3c14b29ccda188dadf55c5822d27cea16d4a2997ac9d0c629affb1d2e",
+      "tamano_bytes": 94500020,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v5.13.9/app-ee9af6d3.zip"
+    },
+    {
+      "archivo": "duckdb_cp311-win_amd64_pyd-54b7e370.zip",
+      "id": "duckdb_cp311-win_amd64_pyd-54b7e370",
+      "sha256": "54b7e370d834ba3e4d8f27de518f44c1ad48cd4bb46b75dbe7f2de3534d15e20",
+      "tamano_bytes": 13050004,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/duckdb_cp311-win_amd64_pyd-54b7e370.zip"
+    },
+    {
+      "archivo": "polars_runtime_32-1-670b6b6c.zip",
+      "id": "polars_runtime_32-1-670b6b6c",
+      "sha256": "670b6b6cfcbc1c0d3356c64f3e4747322fec333bb9f6c8bf38b7e8d1dfcb5427",
+      "tamano_bytes": 51378554,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/polars_runtime_32-1-670b6b6c.zip"
+    },
+    {
+      "archivo": "faiss_cpu_libs-0cb29150.zip",
+      "id": "faiss_cpu_libs-0cb29150",
+      "sha256": "0cb291500be5d29a9511aed0997de855c2943c6151744fa7096f96e09f828c57",
+      "tamano_bytes": 12945057,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/faiss_cpu_libs-0cb29150.zip"
+    },
+    {
+      "archivo": "numpy_libs-8c722ac1.zip",
+      "id": "numpy_libs-8c722ac1",
+      "sha256": "8c722ac110edcec66f07cb2a9430712ee6ecce2251a63861159c21b5d9e8318c",
+      "tamano_bytes": 6691914,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/numpy_libs-8c722ac1.zip"
+    },
+    {
+      "archivo": "pyarrow-3d4fe4ab.zip",
+      "id": "pyarrow-3d4fe4ab",
+      "sha256": "3d4fe4ab5417841c42a4e04626ab72d3faf583cb1a7370ba21eff24957025780",
+      "tamano_bytes": 27608709,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/pyarrow-3d4fe4ab.zip"
+    },
+    {
+      "archivo": "scipy-f2fd7e38.zip",
+      "id": "scipy-f2fd7e38",
+      "sha256": "f2fd7e386df16e4a83225e912bbb0abdf67001f03f334e704aa2ad79d9fa3f2e",
+      "tamano_bytes": 20081590,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/scipy-f2fd7e38.zip"
+    },
+    {
+      "archivo": "sklearn-fa855c86.zip",
+      "id": "sklearn-fa855c86",
+      "sha256": "fa855c861cdd0778c5d61eb21602ccd9980c1889773bade600560297a31b90be",
+      "tamano_bytes": 8299816,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/sklearn-fa855c86.zip"
+    },
+    {
+      "archivo": "streamlit-1ab193e9.zip",
+      "id": "streamlit-1ab193e9",
+      "sha256": "1ab193e935277cd6c4fe16296ac550f9389e70721a162246759e1d52142b000a",
+      "tamano_bytes": 10063605,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/streamlit-1ab193e9.zip"
+    },
+    {
+      "archivo": "torch-1-8e988bc2.zip",
+      "id": "torch-1-8e988bc2",
+      "sha256": "8e988bc2f5d1e5fad85e6624e1b18785a633d2455918ce8e45b08951bfc315c7",
+      "tamano_bytes": 11475056,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/torch-1-8e988bc2.zip"
+    },
+    {
+      "archivo": "torch-2-aadc1833.zip",
+      "id": "torch-2-aadc1833",
+      "sha256": "aadc1833a26104e5e30f9a8b0f1447768472e80de124bc3092e1f06ee34941b9",
+      "tamano_bytes": 84365947,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/torch-2-aadc1833.zip"
+    },
+    {
+      "archivo": "torch-3-d7e87c9e.zip",
+      "id": "torch-3-d7e87c9e",
+      "sha256": "d7e87c9ecace625d74094dc4353d0115a0e2368a96492087127232707fec2c6d",
+      "tamano_bytes": 8980558,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/torch-3-d7e87c9e.zip"
+    },
+    {
+      "archivo": "transformers-10c733ee.zip",
+      "id": "transformers-10c733ee",
+      "sha256": "10c733ee9f52aea58e7cc159e629af7d909fc1960ab15fbdf9a8fad0c3a7e622",
+      "tamano_bytes": 10110424,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/transformers-10c733ee.zip"
+    },
+    {
+      "archivo": "models-multilingual-e5-base-1-f86c3b20.zip",
+      "id": "models-multilingual-e5-base-1-f86c3b20",
+      "sha256": "f86c3b2042d70875fd5c62ed761eb043a1efdf0b95083ead0a1b7c1cb6e2dba7",
+      "tamano_bytes": 801,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/models-multilingual-e5-base-1-f86c3b20.zip"
+    },
+    {
+      "archivo": "models-multilingual-e5-base-2-3bd70332.zip",
+      "id": "models-multilingual-e5-base-2-3bd70332",
+      "sha256": "3bd70332583c85740fc6bc80dd09445672747e50c5753d9bc3bf180492fe1458",
+      "tamano_bytes": 654703659,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/models-multilingual-e5-base-2-3bd70332.zip"
+    },
+    {
+      "archivo": "models-multilingual-e5-base-3-9df28fab.zip",
+      "id": "models-multilingual-e5-base-3-9df28fab",
+      "sha256": "9df28fab139064ba3b2395498814e53bd3e68f6f46657153a2371e8cbc069ac0",
+      "tamano_bytes": 13194518,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/models-multilingual-e5-base-3-9df28fab.zip"
+    },
+    {
+      "archivo": "varios-1-d6855ba9.zip",
+      "id": "varios-1-d6855ba9",
+      "sha256": "d6855ba9b650bb5e310e8e247e60582eab9d059fe23f80eceafd854bd2150408",
+      "tamano_bytes": 39755387,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v5.13.9/varios-1-d6855ba9.zip"
+    },
+    {
+      "archivo": "varios-2-1a52cedb.zip",
+      "id": "varios-2-1a52cedb",
+      "sha256": "1a52cedba70cbec7d5521a2c1457a0f6a5e11367164ab663a628ca1ff133674c",
+      "tamano_bytes": 15559580,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v4.10.7/varios-2-1a52cedb.zip"
+    }
+  ],
+  "producto": "ALPEK",
+  "solo_instalador": false,
+  "tipo": "major",
+  "version": "5.13.9"
+}
