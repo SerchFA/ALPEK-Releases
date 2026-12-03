@@ -1,20 +1,20 @@
 {
-  "caduca": "2028-01-01T22:16:07+00:00",
+  "caduca": "2028-01-07T17:10:03+00:00",
   "canal": "estable",
   "clave_id": "alpek-2026-a",
   "esquema": 2,
-  "fecha": "2026-11-27",
+  "fecha": "2026-12-03",
   "indice": {
-    "archivo": "indice-7c8c7694.json.gz",
-    "sha256": "4ca41725280359f9ce4f1ce11e84ed2f0db6398bf8d2cff56da0d3e5893f6d19",
-    "tamano_bytes": 467459,
-    "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v5.13.9/indice-7c8c7694.json.gz"
+    "archivo": "indice-55042af3.json.gz",
+    "sha256": "10bd4e4dac92f9697b9d4190f2174a97606d8bbc714aabe119bfc2a934f826be",
+    "tamano_bytes": 467816,
+    "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.10/indice-55042af3.json.gz"
   },
   "instalador": {
-    "archivo": "ALPEK_Setup_5.13.9.exe",
-    "sha256": "e631066c67d94dad6c8206779741cf6f11eba277843c53221807eb9a5ab4e000",
-    "tamano_bytes": 802547654,
-    "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v5.13.9/ALPEK_Setup_5.13.9.exe"
+    "archivo": "ALPEK_Setup_6.15.10.exe",
+    "sha256": "372631625ad80e3b1b454ff63dddb2a68123ae759cb94d6de9d87cfc8595f1ec",
+    "tamano_bytes": 802803101,
+    "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.10/ALPEK_Setup_6.15.10.exe"
   },
   "novedades": {
     "1.0.1": {
@@ -600,15 +600,115 @@
         "BOM de equipamentos tem a mesma aparência e uso de Equipamentos: os cartões Estrito, Normal e Flexível são o seletor (clique em qualquer parte), os filtros se ajustam entre si e «Qualidade dos dados» mostra cada problema com a BOM completa e diz «<Vazio>» onde falta um dado.",
         "Ao enviar várias planilhas você agora vê o estado de cada uma: em espera, sendo lida (com os segundos) ou lida, além da barra de avanço. Funciona em todas as ferramentas."
       ]
+    },
+    "6.13.9": {
+      "en": [
+        "New tool in Maintenance: «Maintenance plans». Upload the SAP tables together as they come out of SE16N (MPLA and MPOS; MMPT, T351P, PLWP, PLKO, PLAS, PLPO and EQUI recommended) and the program looks for duplicate maintenance items, in ECC or in S/4HANA.",
+        "A sure duplicate is only the same equipment or location with the same operations, cycle, text and classes. Items of the same equipment with different cycles, and twin equipment with the same plan, go to «to review». A month counts as 30 days.",
+        "Every group explains why: the colour table, the operation-by-operation comparison, the similarity bar and the signals for and against. You decide: they are duplicates, they are not, or you are not sure.",
+        "Items of equipment flagged for deletion or inactive are set aside. «Data quality» flags items without equipment, without cycle, without operations or with task lists that do not exist. Weights have not been calibrated with business decisions yet, and plans do not compare ECC against S/4HANA.",
+        "Improvements in the other tools: a group explanation no longer mixes signals of records that are not in it, and a workstream with many tools shows them in rows of three."
+      ],
+      "es": [
+        "Nueva herramienta en Mantenimiento: «Planes de mantenimiento». Sube juntas las tablas de SAP tal como salen de SE16N (MPLA y MPOS; recomendadas MMPT, T351P, PLWP, PLKO, PLAS, PLPO y EQUI) y el programa busca las posiciones de mantenimiento duplicadas, en ECC o en S/4HANA.",
+        "Duplicado seguro es solo el mismo equipo o ubicación con las mismas operaciones, ciclo, texto y clases. Van «por revisar» las posiciones del mismo equipo con ciclos distintos y los equipos gemelos con el mismo plan. Un mes cuenta como 30 días.",
+        "Cada grupo explica el porqué: la tabla de colores, la comparación operación por operación, la barra de parecido y las señales a favor y en contra. Tú decides: son duplicados, no lo son o no estás seguro.",
+        "Las posiciones de equipos marcados para borrado o inactivos se apartan. «Calidad de los datos» señala posiciones sin equipo, sin ciclo, sin operaciones o con hojas de ruta que no existen. Los pesos todavía no se han calibrado con decisiones del negocio y Planes no compara ECC contra S/4HANA.",
+        "Mejoras en las demás herramientas: la explicación de un grupo ya no mezcla señales de registros que no están en él, y un workstream con muchas herramientas las muestra en filas de tres."
+      ],
+      "fr": [
+        "Nouvel outil dans Maintenance : « Plans de maintenance ». Chargez ensemble les tables SAP telles qu’elles sortent de SE16N (MPLA et MPOS; MMPT, T351P, PLWP, PLKO, PLAS, PLPO et EQUI recommandées) et le programme cherche les postes de maintenance en double, dans ECC ou dans S/4HANA.",
+        "Un doublon certain, c’est uniquement le même équipement ou poste technique avec les mêmes opérations, le même cycle, le même texte et les mêmes classes. Les postes du même équipement avec des cycles différents et les équipements jumeaux avec le même plan vont « à réviser ». Un mois compte pour 30 jours.",
+        "Chaque groupe explique pourquoi : le tableau en couleurs, la comparaison opération par opération, la barre de ressemblance et les signaux favorables et contraires. C’est vous qui décidez : ce sont des doublons, ce n’en sont pas ou vous n’êtes pas certain.",
+        "Les postes des équipements marqués pour suppression ou inactifs sont mis de côté. « Qualité des données » signale les postes sans équipement, sans cycle, sans opérations ou avec des gammes qui n’existent pas. Les poids n’ont pas encore été calibrés avec des décisions d’affaires et les plans ne comparent pas ECC avec S/4HANA.",
+        "Améliorations dans les autres outils : l’explication d’un groupe ne mélange plus les signaux d’enregistrements qui n’en font pas partie, et un domaine avec plusieurs outils les affiche par rangées de trois."
+      ],
+      "pt": [
+        "Nova ferramenta em Manutenção: «Planos de manutenção». Envie juntas as tabelas do SAP como saem da SE16N (MPLA e MPOS; recomendadas MMPT, T351P, PLWP, PLKO, PLAS, PLPO e EQUI) e o programa procura os itens de manutenção duplicados, no ECC ou no S/4HANA.",
+        "Duplicado certo é só o mesmo equipamento ou local com as mesmas operações, ciclo, texto e classes. Vão «para revisar» os itens do mesmo equipamento com ciclos diferentes e os equipamentos gêmeos com o mesmo plano. Um mês conta como 30 dias.",
+        "Cada grupo explica o porquê: a tabela de cores, a comparação operação por operação, a barra de semelhança e os sinais a favor e contra. Você decide: são duplicados, não são, ou você não tem certeza.",
+        "Os itens de equipamentos marcados para eliminação ou inativos são separados. «Qualidade dos dados» aponta itens sem equipamento, sem ciclo, sem operações ou com roteiros que não existem. Os pesos ainda não foram calibrados com decisões do negócio e Planos não compara ECC com S/4HANA.",
+        "Melhorias nas demais ferramentas: a explicação de um grupo não mistura mais sinais de registros que não estão nele, e um workstream com muitas ferramentas as mostra em linhas de três."
+      ]
+    },
+    "6.14.10": {
+      "en": [
+        "The “Start from scratch / Delete everything” option was removed from every tool. “Recover the previous session” is still under “Advanced options” when there is something to recover.",
+        "Settings > About no longer shows the program and data folders."
+      ],
+      "es": [
+        "Se quitó la opción «Empezar de cero / Borrar todo» de todas las herramientas. «Recuperar la sesión anterior» sigue en «Opciones avanzadas» cuando hay algo que recuperar.",
+        "Ajustes > Acerca de ya no muestra las carpetas del programa ni de los datos."
+      ],
+      "fr": [
+        "L’option « Repartir de zéro / Tout supprimer » a été retirée de tous les outils. « Récupérer la session précédente » reste dans les « Options avancées » quand il y a quelque chose à récupérer.",
+        "Réglages > À propos n’affiche plus les dossiers du programme ni des données."
+      ],
+      "pt": [
+        "A opção «Começar do zero / Apagar tudo» foi retirada de todas as ferramentas. «Recuperar a sessão anterior» continua em «Opções avançadas» quando há algo a recuperar.",
+        "Ajustes > Sobre já não mostra as pastas do programa nem dos dados."
+      ]
+    },
+    "6.14.9": {
+      "en": [
+        "New optional step in every tool: «Transform», between «Results» and «Export». If you do not want to transform anything, go straight on and everything comes out as before.",
+        "Format rules (capitals, spaces, serial numbers, tax IDs) and equivalence tables (plant, manufacturer, country, material group and more), with a before and after preview. Tables are filled in on screen or with an Excel template and can be saved.",
+        "In Equipment the load sheet comes out transformed; in the other tools, a transformed data file. In all of them you can download the log with every change.",
+        "Your files, the duplicate search and the duplicates Excel keep using the original data. The program never guesses an equivalence: what is not in your table is kept and noted, or stops the export, as you choose.",
+        "There are no rules yet for fixed or calculated values, nor to reshape ECC data into the S/4HANA structure."
+      ],
+      "es": [
+        "Paso nuevo y opcional en todas las herramientas: «Transformar», entre «Resultados» y «Exportar». Si no quieres transformar nada, sigue de largo y todo sale como antes.",
+        "Reglas de formato (mayúsculas, espacios, números de serie, ID fiscales) y tablas de equivalencias (centro, fabricante, país, grupo de materiales y más), con vista previa del antes y el después. Las tablas se llenan en pantalla o con una plantilla de Excel y se pueden guardar.",
+        "En Equipos sale transformada la planilla de carga; en las demás herramientas, un archivo de datos transformados. En todas puedes bajar la bitácora con cada cambio.",
+        "Tus archivos, la búsqueda de duplicados y el Excel de duplicados siguen usando el dato original. El programa nunca adivina una equivalencia: lo que no está en tu tabla se conserva y se anota, o detiene la exportación, como tú elijas.",
+        "Todavía no hay reglas para llenar valores fijos o calculados ni para reorganizar datos de ECC a la estructura de S/4HANA."
+      ],
+      "fr": [
+        "Nouvelle étape facultative dans tous les outils : « Transformer », entre « Résultats » et « Exporter ». Si vous ne voulez rien transformer, passez à la suite et tout sort comme avant.",
+        "Règles de format (majuscules, espaces, numéros de série, identifiants fiscaux) et tables d’équivalences (division, fabricant, pays, groupe de marchandises et plus), avec un aperçu avant et après. Les tables se remplissent à l’écran ou avec un modèle Excel et peuvent être enregistrées.",
+        "Pour les équipements, la feuille de chargement sort transformée; dans les autres outils, un fichier de données transformées. Dans tous, vous pouvez télécharger le journal de chaque changement.",
+        "Vos fichiers, la recherche de doublons et le fichier Excel des doublons utilisent toujours la donnée d’origine. Le programme ne devine jamais une équivalence : ce qui n’est pas dans votre table est conservé et noté, ou bloque l’export, selon votre choix.",
+        "Il n’y a pas encore de règles pour les valeurs fixes ou calculées ni pour réorganiser les données ECC vers la structure S/4HANA."
+      ],
+      "pt": [
+        "Etapa nova e opcional em todas as ferramentas: «Transformar», entre «Resultados» e «Exportar». Se não quiser transformar nada, siga em frente e tudo sai como antes.",
+        "Regras de formato (maiúsculas, espaços, números de série, ID fiscais) e tabelas de equivalências (centro, fabricante, país, grupo de materiais e mais), com prévia do antes e do depois. As tabelas são preenchidas na tela ou com um modelo em Excel e podem ser salvas.",
+        "Em Equipamentos sai transformada a planilha de carga; nas demais ferramentas, um arquivo de dados transformados. Em todas é possível baixar o registro com cada mudança.",
+        "Seus arquivos, a busca de duplicados e o Excel de duplicados continuam usando o dado original. O programa nunca adivinha uma equivalência: o que não está na sua tabela é mantido e anotado, ou interrompe a exportação, como você escolher.",
+        "Ainda não há regras para preencher valores fixos ou calculados nem para reorganizar dados do ECC para a estrutura do S/4HANA."
+      ]
+    },
+    "6.15.10": {
+      "en": [
+        "When you enter a tool, and on the files screen, a collapsible section tells you which SAP tables the information to upload comes from.",
+        "Materials and Customers and suppliers have a narrowing section: by material type, group and number, or by account group, country and number.",
+        "Results, marks and decisions of every search are kept with no expiry in each tool’s record."
+      ],
+      "es": [
+        "Al entrar a cada herramienta y en la pantalla de archivos hay un apartado desplegable que dice de qué tablas de SAP sale la información que hay que cargar.",
+        "Materiales y Clientes y proveedores tienen el apartado «Acotar»: por tipo, grupo y número de material, o por grupo de cuentas, país y número.",
+        "Los resultados, marcas y decisiones de cada búsqueda se conservan sin caducidad en el registro de cada herramienta."
+      ],
+      "fr": [
+        "En entrant dans chaque outil, et sur l’écran des fichiers, une section dépliable indique de quelles tables SAP viennent les informations à charger.",
+        "Articles et Clients et fournisseurs ont une section de restriction : par type, groupe et numéro d’article, ou par groupe de comptes, pays et numéro.",
+        "Les résultats, marques et décisions de chaque recherche sont conservés sans expiration dans le registre de chaque outil."
+      ],
+      "pt": [
+        "Ao entrar em cada ferramenta e na tela de arquivos há uma seção recolhível que diz de quais tabelas do SAP vem a informação a carregar.",
+        "Materiais e Clientes e fornecedores têm a restrição: por tipo, grupo e número de material, ou por grupo de contas, país e número.",
+        "Os resultados, marcas e decisões de cada busca são guardados sem prazo no registro de cada ferramenta."
+      ]
     }
   },
   "paquetes": [
     {
-      "archivo": "app-ee9af6d3.zip",
-      "id": "app-ee9af6d3",
-      "sha256": "ee9af6d3c14b29ccda188dadf55c5822d27cea16d4a2997ac9d0c629affb1d2e",
-      "tamano_bytes": 94500020,
-      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v5.13.9/app-ee9af6d3.zip"
+      "archivo": "app-6a828430.zip",
+      "id": "app-6a828430",
+      "sha256": "6a82843065b521532a8a79759f4955f945dce1ea1988a8d9faedbd35f31fc271",
+      "tamano_bytes": 94748976,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.10/app-6a828430.zip"
     },
     {
       "archivo": "duckdb_cp311-win_amd64_pyd-54b7e370.zip",
@@ -716,22 +816,22 @@
       "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v3.7.4/models-multilingual-e5-base-3-9df28fab.zip"
     },
     {
-      "archivo": "varios-1-d6855ba9.zip",
-      "id": "varios-1-d6855ba9",
-      "sha256": "d6855ba9b650bb5e310e8e247e60582eab9d059fe23f80eceafd854bd2150408",
-      "tamano_bytes": 39755387,
-      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v5.13.9/varios-1-d6855ba9.zip"
+      "archivo": "varios-1-7063ca44.zip",
+      "id": "varios-1-7063ca44",
+      "sha256": "7063ca44bac94d506e337039db4bda920bb87f575741d229e973c50ac3d9502f",
+      "tamano_bytes": 39757401,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.10/varios-1-7063ca44.zip"
     },
     {
-      "archivo": "varios-2-1a52cedb.zip",
-      "id": "varios-2-1a52cedb",
-      "sha256": "1a52cedba70cbec7d5521a2c1457a0f6a5e11367164ab663a628ca1ff133674c",
-      "tamano_bytes": 15559580,
-      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v4.10.7/varios-2-1a52cedb.zip"
+      "archivo": "varios-2-7d580e22.zip",
+      "id": "varios-2-7d580e22",
+      "sha256": "7d580e225a1f22dd3211360f6aedafd84f04a5fe47a4c99c0c21ccd6d2bebd0c",
+      "tamano_bytes": 15559696,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.10/varios-2-7d580e22.zip"
     }
   ],
   "producto": "ALPEK",
   "solo_instalador": false,
-  "tipo": "major",
-  "version": "5.13.9"
+  "tipo": "feat",
+  "version": "6.15.10"
 }
