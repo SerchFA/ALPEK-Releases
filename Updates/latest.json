@@ -1,20 +1,20 @@
 {
-  "caduca": "2028-01-07T17:10:03+00:00",
+  "caduca": "2028-01-22T17:18:22+00:00",
   "canal": "estable",
   "clave_id": "alpek-2026-a",
   "esquema": 2,
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-18",
   "indice": {
-    "archivo": "indice-55042af3.json.gz",
-    "sha256": "10bd4e4dac92f9697b9d4190f2174a97606d8bbc714aabe119bfc2a934f826be",
-    "tamano_bytes": 467816,
-    "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.10/indice-55042af3.json.gz"
+    "archivo": "indice-18077fce.json.gz",
+    "sha256": "fab0010ee8a4c005de54da7952855a14c2abdeadbc3136b33ecba3479c6568e9",
+    "tamano_bytes": 467868,
+    "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.11/indice-18077fce.json.gz"
   },
   "instalador": {
-    "archivo": "ALPEK_Setup_6.15.10.exe",
-    "sha256": "372631625ad80e3b1b454ff63dddb2a68123ae759cb94d6de9d87cfc8595f1ec",
-    "tamano_bytes": 802803101,
-    "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.10/ALPEK_Setup_6.15.10.exe"
+    "archivo": "ALPEK_Setup_6.15.11.exe",
+    "sha256": "44fc55659277070fb098487cca455d063a14e1412be809c26cd17277ef8dfdbe",
+    "tamano_bytes": 802777036,
+    "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.11/ALPEK_Setup_6.15.11.exe"
   },
   "novedades": {
     "1.0.1": {
@@ -700,15 +700,37 @@
         "Materiais e Clientes e fornecedores têm a restrição: por tipo, grupo e número de material, ou por grupo de contas, país e número.",
         "Os resultados, marcas e decisões de cada busca são guardados sem prazo no registro de cada ferramenta."
       ]
+    },
+    "6.15.11": {
+      "en": [
+        "On a computer with a freshly installed Windows, checking for and downloading updates no longer fails with the “red” (network) error because Windows was still missing security certificates.",
+        "If an update fails with “red” in an earlier version, download the installer from the A.L.P.E.K. releases page with your browser and run it: your data is kept.",
+        "When an update cannot be downloaded, “Export diagnostics” keeps the cause, with no paths or data from your computer."
+      ],
+      "es": [
+        "En una computadora con Windows recién instalado, buscar y descargar actualizaciones ya no falla con el error «red» porque a Windows todavía le faltaran certificados de seguridad.",
+        "Si en una versión anterior la actualización falla con «red», descarga el instalador desde la página de versiones de A.L.P.E.K. con tu navegador y ejecútalo: tus datos se conservan.",
+        "Cuando una actualización no se puede descargar, «Exportar diagnóstico» guarda la causa, sin rutas ni datos de tu equipo."
+      ],
+      "fr": [
+        "Sur un ordinateur dont Windows vient d’être installé, la recherche et le téléchargement des mises à jour n’échouent plus avec l’erreur « red » (réseau) parce qu’il manquait encore à Windows des certificats de sécurité.",
+        "Si une mise à jour échoue avec « red » dans une version antérieure, téléchargez le programme d’installation depuis la page des versions d’A.L.P.E.K. avec votre navigateur et exécutez-le : vos données sont conservées.",
+        "Quand une mise à jour ne peut pas être téléchargée, « Exporter le diagnostic » conserve la cause, sans chemins ni données de votre ordinateur."
+      ],
+      "pt": [
+        "Em um computador com o Windows recém-instalado, buscar e baixar atualizações já não falha com o erro «red» (rede) porque ainda faltavam certificados de segurança ao Windows.",
+        "Se em uma versão anterior a atualização falhar com «red», baixe o instalador da página de versões do A.L.P.E.K. com o seu navegador e execute-o: seus dados são mantidos.",
+        "Quando uma atualização não pode ser baixada, «Exportar diagnóstico» guarda a causa, sem caminhos nem dados do seu computador."
+      ]
     }
   },
   "paquetes": [
     {
-      "archivo": "app-6a828430.zip",
-      "id": "app-6a828430",
-      "sha256": "6a82843065b521532a8a79759f4955f945dce1ea1988a8d9faedbd35f31fc271",
-      "tamano_bytes": 94748976,
-      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.10/app-6a828430.zip"
+      "archivo": "app-02905acb.zip",
+      "id": "app-02905acb",
+      "sha256": "02905acb604d430d11533fdb4487e260762aaf7aaf4092c73b2f79ca4de70625",
+      "tamano_bytes": 94756000,
+      "url": "https://github.com/SerchFA/ALPEK-Releases/releases/download/v6.15.11/app-02905acb.zip"
     },
     {
       "archivo": "duckdb_cp311-win_amd64_pyd-54b7e370.zip",
@@ -832,6 +854,6 @@
   ],
   "producto": "ALPEK",
   "solo_instalador": false,
-  "tipo": "feat",
-  "version": "6.15.10"
+  "tipo": "fix",
+  "version": "6.15.11"
 }
